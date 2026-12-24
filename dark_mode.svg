@@ -198,10 +198,10 @@
     <text x="700" y="130" class="value"> ParchLinux 7.2.11, Windows 10, Android 14</text>
     
     <text x="570" y="155" class="label">Uptime (IRST): </text>
-    <text x="700" y="155" class="value"> 19y 4m 23d 09:14:11</text>
+    <text x="700" y="155" class="value"> 19y 4m 24d 09:17:36</text>
 
     <text x="570" y="180" class="label">Uptime (UTC): </text>
-    <text x="700" y="180" class="value"> 19y 4m 23d 05:44:11</text>
+    <text x="700" y="180" class="value"> 19y 4m 24d 05:47:36</text>
 
     <text x="570" y="205" class="label">University: </text> 
     <text x="700" y="205" class="value"> University of Lorestan</text>
@@ -273,9 +273,9 @@
     <line x1="30" y1="830" x2="960" y2="830" class="separator"/>
     
     <text x="30" y="850" class="footer">
-        ╰─ Last Updated: 2026-12-23 09:14 IRST (Local)
+        ╰─ Last Updated: 2026-12-24 09:17 IRST (Local)
         <tspan class="accent-text"> | </tspan>
-        2026-12-23 05:44 UTC (Global)
+        2026-12-24 05:47 UTC (Global)
         <tspan class="accent-text"> | By Arshia Ghobadi ♥</tspan>
     </text>
     
